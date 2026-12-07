@@ -1,8 +1,8 @@
 # Referencias TP v13
 
-Se añadieron 47 PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
+Se añadieron 52 referencias en PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
 
-Los nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente.
+Los nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente. La referencia 77 de Lucas está dividida en tres PDF (pp. 184–196, 197–240 y 289–321).
 
 ## Recursos en línea
 
@@ -11,7 +11,7 @@ Los nombres de archivo comienzan con el número de la lista original. Algunas so
 
 ## Pendientes de conseguir o verificar
 
-Las siguientes 67 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
+Las siguientes 62 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
 
 - **3. Alboiu (2015)**, On the parity of the prime-counting function and related problems.
 - **4. Alladi (1982)**, Asymptotic estimates of sums involving the Moebius function II.
@@ -49,10 +49,7 @@ Las siguientes 67 referencias aún no tienen PDF verificado aquí. Se han consul
 - **69. Lacey (1990)**, A note on the almost sure central limit theorem — [fuente](https://doi.org/10.1016/0167-7152(90)90056-d).
 - **72. Lang (1987)**, Elliptic Functions — [fuente](https://doi.org/10.1007/978-1-4612-4752-4).
 - **76. Liu (2016)**, On the distribution of squarefree numbers — [fuente](https://doi.org/10.1016/j.jnt.2015.07.013).
-- **77. Lucas (1878)**, Theorie des fonctions numeriques simplement periodiques.
 - **83. Matulef (2010)**, Testing halfspaces.
-- **84. Menchoff (1923)**, Sur les series de fonctions orthogonales I.
-- **85. Mertens (1874)**, Ein Beitrag zur analytischen Zahlentheorie.
 - **86. Metropolis (1983)**, Witt vectors and the algebra of necklaces.
 - **87. Milnor (1983)**, On polylogarithms Hurwitz zeta functions and the Kubert identities — [fuente](https://doi.org/10.5169/seals-52983).
 - **88. Montgomery (2007)**, Multiplicative Number Theory I Classical Theory.
@@ -61,7 +58,6 @@ Las siguientes 67 referencias aún no tienen PDF verificado aquí. Se han consul
 - **94. Paley (1932)**, A note on analytic functions in the unit circle — [fuente](https://doi.org/10.1017/s0305004100010112).
 - **97. Patri (2013)**, Sum of the generalized harmonic series with even natural exponent.
 - **98. Pollack (2003)**, On the p-adic L-function of a modular form at a supersingular prime — [fuente](https://doi.org/10.1215/s0012-7094-03-11835-9).
-- **100. Rademacher (1922)**, Einige Satze uber Reihen von allgemeinen Orthogonalfunktionen.
 - **101. Rankin (1938)**, The difference between consecutive prime numbers.
 - **102. Riesz (1932)**, Sur un theoreme de maximum de MM Hardy et Littlewood — [fuente](https://doi.org/10.1112/jlms/s1-7.1.10).
 - **105. Royer (1977)**, Wigner function as the expectation value of a parity operator — [fuente](https://doi.org/10.1103/physreva.15.449).
@@ -74,7 +70,6 @@ Las siguientes 67 referencias aún no tienen PDF verificado aquí. Se han consul
 - **115. Spira (1994)**, Some zeros of the Titchmarsh counterexample.
 - **116. Stark (1967)**, A complete determination of the complex quadratic fields of class-number one — [fuente](https://doi.org/10.1307/mmj/1028999653).
 - **120. Titchmarsh (1948)**, Introduction to the Theory of Fourier Integrals.
-- **122. Tsang (1986)**, Some omega-theorems for the Riemann zeta-function.
 - **123. Tsang (1985)**, The distribution of r-tuples of squarefree numbers.
 - **124. Tsang (1984)**, The distribution of the values of the Riemann zeta function.
 - **126. Vishik (1976)**, Non-archimedean measures connected with Dirichlet series — [fuente](https://doi.org/10.1070/sm1976v028n02abeh001648).
