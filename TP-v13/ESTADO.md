@@ -1,6 +1,6 @@
 # Referencias TP v13
 
-Se añadieron 46 PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
+Se añadieron 47 PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
 
 Los nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente.
 
@@ -11,7 +11,7 @@ Los nombres de archivo comienzan con el número de la lista original. Algunas so
 
 ## Pendientes de conseguir o verificar
 
-Las siguientes 68 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
+Las siguientes 67 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
 
 - **3. Alboiu (2015)**, On the parity of the prime-counting function and related problems.
 - **4. Alladi (1982)**, Asymptotic estimates of sums involving the Moebius function II.
@@ -58,7 +58,6 @@ Las siguientes 68 referencias aún no tienen PDF verificado aquí. Se han consul
 - **88. Montgomery (2007)**, Multiplicative Number Theory I Classical Theory.
 - **89. Murota (2003)**, Discrete Convex Analysis — [fuente](https://doi.org/10.1137/1.9780898718508).
 - **92. Oberhettinger (1974)**, Tables of Mellin Transforms.
-- **93. OpenAI (2026)**, Ordinary two-point correlations of multiplicative functions — [fuente](https://doi.org/10.83295/7aet-gbue).
 - **94. Paley (1932)**, A note on analytic functions in the unit circle — [fuente](https://doi.org/10.1017/s0305004100010112).
 - **97. Patri (2013)**, Sum of the generalized harmonic series with even natural exponent.
 - **98. Pollack (2003)**, On the p-adic L-function of a modular form at a supersingular prime — [fuente](https://doi.org/10.1215/s0012-7094-03-11835-9).
@@ -82,4 +81,4 @@ Las siguientes 68 referencias aún no tienen PDF verificado aquí. Se han consul
 - **127. Vlastakis (2013)**, Deterministically encoding quantum information using 100-photon Schrodinger cat states — [fuente](https://doi.org/10.1126/science.1243289).
 - **128. Whittaker (1927)**, A Course of Modern Analysis.
 
-La referencia 39 carece de título o páginas de capítulo. La 93 se identificó en un índice con el DOI 10.83295/7aet-gbue; queda por comprobar el documento.
+La referencia 39 carece de título o páginas de capítulo.
