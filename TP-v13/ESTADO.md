@@ -9,6 +9,8 @@ Los nombres de archivo comienzan con el número de la lista original. Algunas so
 - 90. [NIST DLMF § 5.11(ii)](https://dlmf.nist.gov/5.11#ii).
 - 91. [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/).
 
+Lista en texto plano con DOI: [PENDIENTES_DOI.txt](PENDIENTES_DOI.txt).
+
 ## Pendientes de conseguir o verificar
 
 Las siguientes 62 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
