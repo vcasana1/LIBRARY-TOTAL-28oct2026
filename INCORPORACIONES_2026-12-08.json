@@ -1,0 +1,691 @@
+{
+ "date": "2026-12-08",
+ "repository": "vcasana1/LIBRARY-TOTAL-28oct2026",
+ "branch": "main",
+ "note": "Flat folder: TP-v13/ and DOCUMENTOS_PARCIALES/ merged into the root and the whole folder renumbered. git blob ids given (identical blob id = identical bytes).",
+ "incorporated": [
+  {
+   "old": "TP-v13/002_Akbary_2014.pdf",
+   "new": "003_Akbary_2014.pdf",
+   "git_blob": "b5bd3479aeef6c173c884a1a95d2f582c9deb1e1"
+  },
+  {
+   "old": "TP-v13/003_Alboiu_2014_Parity_Prime_Counting_Function.pdf",
+   "new": "005_Alboiu_2014_Parity_Prime_Counting_Function.pdf",
+   "git_blob": "67ce4c3ea15b35e2c05c51e265e26bf1c1b346e0"
+  },
+  {
+   "old": "TP-v13/004_Alladi_1982_Moebius_Function_II.pdf",
+   "new": "007_Alladi_1982_Moebius_Function_II.pdf",
+   "git_blob": "0de47d9688345737c184efff7d0833af4983b349"
+  },
+  {
+   "old": "TP-v13/005_Amice_1975.pdf",
+   "new": "011_Amice_1975.pdf",
+   "git_blob": "646ffb2c4183386db6cc543d107323046aa972ab"
+  },
+  {
+   "old": "TP-v13/007_Ardila_2003.pdf",
+   "new": "015_Ardila_2003.pdf",
+   "git_blob": "c616c893ed0cfd1e6495713115493e650722722c"
+  },
+  {
+   "old": "TP-v13/008_Baez-Duarte_2005.pdf",
+   "new": "026_Baez-Duarte_2005.pdf",
+   "git_blob": "1d37532fd3e8a4e8ce6af8da7c0a633c9bfc910c"
+  },
+  {
+   "old": "TP-v13/011_Behrend_1946_Three_Term_Arithmetic_Progressions.pdf",
+   "new": "039_Behrend_1946_Three_Term_Arithmetic_Progressions.pdf",
+   "git_blob": "94057b5b41cd6a2d4be6ed3e88d4ef064a98be97"
+  },
+  {
+   "old": "TP-v13/013_Blais_2004.pdf",
+   "new": "055_Blais_2004.pdf",
+   "git_blob": "1bc1821d34f0f276d2e606bce576a22e1660a8ef"
+  },
+  {
+   "old": "TP-v13/012_Blais_2021.pdf",
+   "new": "056_Blais_2021.pdf",
+   "git_blob": "847bfc766432e69d4e7156443c9a186071c7d6d9"
+  },
+  {
+   "old": "TP-v13/Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf",
+   "new": "058_Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf",
+   "git_blob": "ebc13f4dac641df20beb2d0442b0086e85fbf9a3"
+  },
+  {
+   "old": "TP-v13/014_Boissonneault_2009.pdf",
+   "new": "064_Boissonneault_2009.pdf",
+   "git_blob": "5841d421da373b79f7f66aee8475ee859049b563"
+  },
+  {
+   "old": "TP-v13/016_Bombieri-Lagarias_1999_Complements_Li_Criterion.pdf",
+   "new": "065_Bombieri-Lagarias_1999_Complements_Li_Criterion.pdf",
+   "git_blob": "250077c5e7196419ab885af792e692eca5df3c7f"
+  },
+  {
+   "old": "TP-v13/017_Bonin_2003.pdf",
+   "new": "072_Bonin_2003.pdf",
+   "git_blob": "a3f75afcb43067fb096a87ccf8012ed481c30a4c"
+  },
+  {
+   "old": "TP-v13/019_Bremermann-Oehme-Taylor_1958_Dispersion_Relations.pdf",
+   "new": "081_Bremermann-Oehme-Taylor_1958_Dispersion_Relations.pdf",
+   "git_blob": "f10a18f89acda5d41df4c50c27eb21bafc0cc3ae"
+  },
+  {
+   "old": "TP-v13/020_Brosamler_1988_Almost_Everywhere_Central_Limit_Theorem.pdf",
+   "new": "087_Brosamler_1988_Almost_Everywhere_Central_Limit_Theorem.pdf",
+   "git_blob": "4c59671441ccc46646209f22b815fa49891a31c4"
+  },
+  {
+   "old": "TP-v13/021_Carneiro_2013.pdf",
+   "new": "097_Carneiro_2013.pdf",
+   "git_blob": "8e867fa67af0ebed1e702e6540d22edbf7a4d196"
+  },
+  {
+   "old": "TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_1_de_3.pdf",
+   "new": "101_Cassels_Geometry_of_Numbers_1997_Parte_1_de_3.pdf",
+   "git_blob": "f82917e3a3ba0d26ea0aac1673b79c8b507396e9"
+  },
+  {
+   "old": "TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_2_de_3.pdf",
+   "new": "102_Cassels_Geometry_of_Numbers_1997_Parte_2_de_3.pdf",
+   "git_blob": "85d2eaf2cd3fa19e926b62826f37bd226e37a372"
+  },
+  {
+   "old": "TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_3_de_3.pdf",
+   "new": "103_Cassels_Geometry_of_Numbers_1997_Parte_3_de_3.pdf",
+   "git_blob": "4b58fb7b60fa6a95900f07b8e781864ca54e7a9b"
+  },
+  {
+   "old": "TP-v13/023_Cellarosi_2013.pdf",
+   "new": "104_Cellarosi_2013.pdf",
+   "git_blob": "25d572135058d7a3d6d872c137ae1cc6c0abd91b"
+  },
+  {
+   "old": "TP-v13/024_Chan_2023.pdf",
+   "new": "106_Chan_2023.pdf",
+   "git_blob": "de0d3eb9fefb0d2cd523de206308ed5b88b1c42b"
+  },
+  {
+   "old": "TP-v13/025_Clerk_2007.pdf",
+   "new": "113_Clerk_2007.pdf",
+   "git_blob": "0129a139512ef8cef7ef1f3af514b7f607049668"
+  },
+  {
+   "old": "TP-v13/026_Clopper-Pearson_1934_Binomial_Confidence_Limits.pdf",
+   "new": "114_Clopper-Pearson_1934_Binomial_Confidence_Limits.pdf",
+   "git_blob": "ba8eef0b5979a99c19430b977ba13d61b17dbba8"
+  },
+  {
+   "old": "TP-v13/028_Csaki-Mohanty_1981_Excursion_and_Meander.pdf",
+   "new": "133_Csaki-Mohanty_1981_Excursion_and_Meander.pdf",
+   "git_blob": "cb4ff2ad3a68f73cf4b851e48e9a1e25e910da38"
+  },
+  {
+   "old": "TP-v13/032_Dobner_2024.pdf",
+   "new": "147_Dobner_2024.pdf",
+   "git_blob": "655fb8d588887d782aea9468c8b98c4848e9d6aa"
+  },
+  {
+   "old": "TP-v13/034_Espinosa_2000.pdf",
+   "new": "155_Espinosa_2000.pdf",
+   "git_blob": "ae4544aad1739b4842a3b9cc9c21651ac56b65f4"
+  },
+  {
+   "old": "TP-v13/040_Frobenius_1877.pdf",
+   "new": "172_Frobenius_1877.pdf",
+   "git_blob": "6811a7d7794c8192535339d69c63bf0e090321db"
+  },
+  {
+   "old": "TP-v13/045_Gorodetsky_2021.pdf",
+   "new": "193_Gorodetsky_2021.pdf",
+   "git_blob": "4ca4d28f90352e8a2fa67d5c06bf0468e5396368"
+  },
+  {
+   "old": "TP-v13/044_Gorodetsky_2023.pdf",
+   "new": "194_Gorodetsky_2023.pdf",
+   "git_blob": "1d253efc151be8a02772c163431700a1de75e566"
+  },
+  {
+   "old": "TP-v13/048_Hackmann_2016.pdf",
+   "new": "208_Hackmann_2016.pdf",
+   "git_blob": "9cf938ed9ca185525608cf9e3eb410c83ac99c96"
+  },
+  {
+   "old": "TP-v13/053_Heyl_2013.pdf",
+   "new": "226_Heyl_2013.pdf",
+   "git_blob": "9bfe96a938d0b6af5562b92749f76c957286be7f"
+  },
+  {
+   "old": "TP-v13/062_Johnson_2010.pdf",
+   "new": "259_Johnson_2010.pdf",
+   "git_blob": "1b360b234c9f8769eb03131747ad9da8dfc8dd80"
+  },
+  {
+   "old": "TP-v13/063_Kanemitsu_1996.pdf",
+   "new": "270_Kanemitsu_1996.pdf",
+   "git_blob": "7311f5fee054e4e1ad53a29099ef66a5af716d03"
+  },
+  {
+   "old": "TP-v13/064_Kirchmair_2013.pdf",
+   "new": "286_Kirchmair_2013.pdf",
+   "git_blob": "958de901a2e916a3eb31188c51d38b03ba02dd6f"
+  },
+  {
+   "old": "TP-v13/066_Koch_2007.pdf",
+   "new": "289_Koch_2007.pdf",
+   "git_blob": "87f5622624c01325aacd9f351d70392fd852fc77"
+  },
+  {
+   "old": "TP-v13/067_Koukoulopoulos_2020.pdf",
+   "new": "301_Koukoulopoulos_2020.pdf",
+   "git_blob": "161e965a4e24c2e6b8e9a88987a1a3c258548791"
+  },
+  {
+   "old": "TP-v13/068_Kubert_1979.pdf",
+   "new": "307_Kubert_1979.pdf",
+   "git_blob": "87be942a68d2070901376c8fe9efcc3c6f148545"
+  },
+  {
+   "old": "TP-v13/070_Lagarias_2020.pdf",
+   "new": "313_Lagarias_2020.pdf",
+   "git_blob": "68c3004459be2128b7ee581f11cbd451016934aa"
+  },
+  {
+   "old": "TP-v13/071_Lamzouri_2026.pdf",
+   "new": "314_Lamzouri_2026.pdf",
+   "git_blob": "3542d0093cb69414e43651c24ceb04b2801036ac"
+  },
+  {
+   "old": "TP-v13/074_Lee_2019.pdf",
+   "new": "322_Lee_2019.pdf",
+   "git_blob": "f50484904f54682637fb91949b6f749932aa7f0d"
+  },
+  {
+   "old": "TP-v13/077_Lucas_1878.pdf",
+   "new": "334_Lucas_1878.pdf",
+   "git_blob": "69f55da0cbf7b75707ee47df088991b979e3ee19"
+  },
+  {
+   "old": "TP-v13/077_Lucas_1878_2369311.pdf",
+   "new": "335_Lucas_1878_2369311.pdf",
+   "git_blob": "e53725f11bc3f47f09a506cde53fcb93c3d058d1"
+  },
+  {
+   "old": "TP-v13/077_Lucas_1878_2369373.pdf",
+   "new": "336_Lucas_1878_2369373.pdf",
+   "git_blob": "68133f65be62aa78ed94cdc66b5ce097814bcff2"
+  },
+  {
+   "old": "TP-v13/078_Martin_2023.pdf",
+   "new": "339_Martin_2023.pdf",
+   "git_blob": "75aee97a69ac81272d75c9809c902200067ee777"
+  },
+  {
+   "old": "TP-v13/079_Matiyasevich_2014.pdf",
+   "new": "342_Matiyasevich_2014.pdf",
+   "git_blob": "bf79d1672126642218829301818f60fa2fb4bd7f"
+  },
+  {
+   "old": "TP-v13/Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf",
+   "new": "348_Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf",
+   "git_blob": "2c9ce44b7466c3c7f5a8e03ca80ffd294708789f"
+  },
+  {
+   "old": "TP-v13/080_Matomaki_2015.pdf",
+   "new": "351_Matomaki_2015.pdf",
+   "git_blob": "d77863f88fbb9c51e3cb83d04dc03c40736973b6"
+  },
+  {
+   "old": "TP-v13/081_Matomaki_2020.pdf",
+   "new": "353_Matomaki_2020.pdf",
+   "git_blob": "8285092dde1b67d7c25d61f6eda910debc5207de"
+  },
+  {
+   "old": "TP-v13/082_Matomaki_2026.pdf",
+   "new": "354_Matomaki_2026.pdf",
+   "git_blob": "0622141bc624413a61de4de86c8e83898dbfd512"
+  },
+  {
+   "old": "TP-v13/084_Menchoff_1923.pdf",
+   "new": "356_Menchoff_1923.pdf",
+   "git_blob": "07fe2853757a816b1eea6912e072fb4954f81e5b"
+  },
+  {
+   "old": "TP-v13/085_Mertens_1874.pdf",
+   "new": "357_Mertens_1874.pdf",
+   "git_blob": "cded762c4b7a3cc79c90348007e99249442fb214"
+  },
+  {
+   "old": "DOCUMENTOS_PARCIALES/Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf",
+   "new": "386_Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf",
+   "git_blob": "cafe42e29c65b7868a29e9f7962384edd5e7e471"
+  },
+  {
+   "old": "TP-v13/093_OpenAI_2026.pdf",
+   "new": "387_OpenAI_2026.pdf",
+   "git_blob": "a6bcdeded9bbafdaf5a826889e544f67e43bbb04"
+  },
+  {
+   "old": "TP-v13/095_Pandey_2024.pdf",
+   "new": "389_Pandey_2024.pdf",
+   "git_blob": "dc29d8fc1e2ba3c2048ddebbfea7a2ded7101d59"
+  },
+  {
+   "old": "TP-v13/096_Pandey_2026.pdf",
+   "new": "390_Pandey_2026.pdf",
+   "git_blob": "fd127e10586f4a3bf4de44f6cba0e1fcc6abb68d"
+  },
+  {
+   "old": "TP-v13/099_Pollack_2023.pdf",
+   "new": "404_Pollack_2023.pdf",
+   "git_blob": "336466da43461e2b2000309d2df7602c848159c1"
+  },
+  {
+   "old": "TP-v13/100_Rademacher_1922.pdf",
+   "new": "407_Rademacher_1922.pdf",
+   "git_blob": "8b480de1dc08a1a7452fc1ab5d807aef092ea032"
+  },
+  {
+   "old": "TP-v13/Resena_Cochran_Sampling_Techniques_1965.pdf",
+   "new": "412_Resena_Cochran_Sampling_Techniques_1965.pdf",
+   "git_blob": "179d5d16c5bb92428ad65e00175fe08d5e57529d"
+  },
+  {
+   "old": "TP-v13/103_Rigetti_2012.pdf",
+   "new": "418_Rigetti_2012.pdf",
+   "git_blob": "598705a62c70ca3cafda75595355c3b6ac6c716c"
+  },
+  {
+   "old": "TP-v13/108_Sears_2012.pdf",
+   "new": "431_Sears_2012.pdf",
+   "git_blob": "d7ef5070d68b5c8dae94374b878b3684d43ae7c9"
+  },
+  {
+   "old": "TP-v13/112_Siegel_1935.pdf",
+   "new": "441_Siegel_1935.pdf",
+   "git_blob": "5257829db71956b846bc224b5eb8d9c41a200f59"
+  },
+  {
+   "old": "TP-v13/114_Sondow_2010.pdf",
+   "new": "442_Sondow_2010.pdf",
+   "git_blob": "40c30c102738266b0c0d1c09dc0fa24da29c3c17"
+  },
+  {
+   "old": "TP-v13/117_Stickelberger_1890.pdf",
+   "new": "450_Stickelberger_1890.pdf",
+   "git_blob": "491793a80c5991bd342d1b9f934b854c860cfb95"
+  },
+  {
+   "old": "TP-v13/118_Tao_2017.pdf",
+   "new": "457_Tao_2017.pdf",
+   "git_blob": "5fc54035ffae2a900b4854df8198e3fa974d8ec1"
+  },
+  {
+   "old": "TP-v13/119_Teravainen_2025.pdf",
+   "new": "461_Teravainen_2025.pdf",
+   "git_blob": "f2844ede4f67a640b60c28adee46a689cabaa827"
+  },
+  {
+   "old": "TP-v13/121_Tolev_2006.pdf",
+   "new": "464_Tolev_2006.pdf",
+   "git_blob": "62eff31d011fd2f062b2c13fabfb65134f023554"
+  },
+  {
+   "old": "TP-v13/122_Tsang_1986.pdf",
+   "new": "469_Tsang_1986.pdf",
+   "git_blob": "d0283559141522385c789615d9de7155252d58bd"
+  },
+  {
+   "old": "TP-v13/125_Verjovsky_2026.pdf",
+   "new": "474_Verjovsky_2026.pdf",
+   "git_blob": "6781a6a03e43db64235933a54db809b54d4582c3"
+  },
+  {
+   "old": "TP-v13/129_Yan_2018.pdf",
+   "new": "479_Yan_2018.pdf",
+   "git_blob": "cba30b543f2b93c9d7842caa7f51da8dea87319c"
+  }
+ ],
+ "tp_v13_status_note": "# Referencias TP v13\n\nLa carpeta contiene 68 PDF (61 referencias de la lista original, más los añadidos posteriores indicados abajo). Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.\n\nLos nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente. La referencia 77 de Lucas está dividida en tres PDF (pp. 184–196, 197–240 y 289–321).\n\nCassels: reimpresión de la edición de 1971, en tres PDF consecutivos. La reseña de Cochran no sustituye al libro, que sigue pendiente.\n\n## Añadido el 2026-12-08\n\n- Matomäki, Shao, Tao, Teräväinen, *Higher uniformity of arithmetic functions in short intervals I. All intervals*, Forum Math. Pi 11 (2023), e29, doi:10.1017/fmp.2023.28 (acceso abierto): `Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf`.\n\n## Recursos en línea\n\n- 90. [NIST DLMF § 5.11(ii)](https://dlmf.nist.gov/5.11#ii).\n- 91. [NIST Digital Library of Mathematical Functions](https://dlmf.nist.gov/).\n\nLista en texto plano con DOI: [PENDIENTES_DOI.txt](PENDIENTES_DOI.txt).\n\n## Pendientes de conseguir o verificar\n\nLas siguientes 53 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.\n\n- **27. Cochran (1977)**, Sampling Techniques.\n- **29. Csordas (1994)**, Lehmer pairs of zeros the de Bruijn Newman constant and the Riemann hypothesis.\n- **30. Davenport (2000)**, Multiplicative Number Theory — [fuente](https://doi.org/10.1007/978-1-4757-5927-3).\n- **31. Davenport (1937)**, On some infinite series involving arithmetical functions II.\n- **33. Dykman (1987)**, Zero-phonon lineshape of impurity centers interacting with local or quasilocal vibrations.\n- **35. Esseen (1945)**, Fourier analysis of distribution functions A mathematical study of the Laplace Gaussian law.\n- **36. Feller (1968)**, An Introduction to Probability Theory and Its Applications volume I.\n- **37. Filaseta (1992)**, On gaps between squarefree numbers II.\n- **39. Fisher (1965)**, Lectures in Theoretical Physics Brittin University of Colorado.\n- **41. Glauber (1963)**, Coherent and incoherent states of the radiation field — [fuente](https://doi.org/10.1103/physrev.131.2766).\n- **42. Gonek (1993)**, An explicit formula of Landau and its applications to the theory of the zeta-function.\n- **43. Gonek (1989)**, On negative moments of the Riemann zeta-function — [fuente](https://doi.org/10.1112/s0025579300013589).\n- **46. Gowers (2001)**, A new proof of Szemeredi's theorem — [fuente](https://doi.org/10.1007/s00039-001-0332-9).\n- **47. Grossmann (1913)**, Uber die Nullstellen der Riemannschen Zeta-Funktion und der Dirichletschen L-Funktionen.\n- **49. Hall (1982)**, Squarefree numbers on short intervals.\n- **51. Hecke (1920)**, Eine neue Art von Zetafunktionen und ihre Beziehungen zur Verteilung der Primzahlen Zweite Mitteilung.\n- **52. Heegner (1952)**, Diophantische Analysis und Modulfunktionen.\n- **54. Hildebrand (1986)**, On consecutive values of the Liouville function.\n- **55. Hoeffding (1951)**, A combinatorial central limit theorem — [fuente](https://doi.org/10.1214/aoms/1177729545).\n- **56. Hoeffding (1963)**, Probability inequalities for sums of bounded random variables.\n- **57. Hooley (1973)**, On the distribution of square-free numbers.\n- **58. Hormander (1990)**, The Analysis of Linear Partial Differential Operators I.\n- **59. Hubert (1976)**, Quadratic assignment as a general data analysis strategy — [fuente](https://doi.org/10.1111/j.2044-8317.1976.tb00714.x).\n- **65. Kobayashi (2003)**, Iwasawa theory for elliptic curves at supersingular primes.\n- **69. Lacey (1990)**, A note on the almost sure central limit theorem — [fuente](https://doi.org/10.1016/0167-7152(90)90056-d).\n- **72. Lang (1987)**, Elliptic Functions — [fuente](https://doi.org/10.1007/978-1-4612-4752-4).\n- **76. Liu (2016)**, On the distribution of squarefree numbers — [fuente](https://doi.org/10.1016/j.jnt.2015.07.013).\n- **83. Matulef (2010)**, Testing halfspaces.\n- **86. Metropolis (1983)**, Witt vectors and the algebra of necklaces.\n- **87. Milnor (1983)**, On polylogarithms Hurwitz zeta functions and the Kubert identities — [fuente](https://doi.org/10.5169/seals-52983).\n- **88. Montgomery (2007)**, Multiplicative Number Theory I Classical Theory.\n- **89. Murota (2003)**, Discrete Convex Analysis — [fuente](https://doi.org/10.1137/1.9780898718508).\n- **92. Oberhettinger (1974)**, Tables of Mellin Transforms.\n- **94. Paley (1932)**, A note on analytic functions in the unit circle — [fuente](https://doi.org/10.1017/s0305004100010112).\n- **97. Patri (2013)**, Sum of the generalized harmonic series with even natural exponent.\n- **98. Pollack (2003)**, On the p-adic L-function of a modular form at a supersingular prime — [fuente](https://doi.org/10.1215/s0012-7094-03-11835-9).\n- **101. Rankin (1938)**, The difference between consecutive prime numbers.\n- **102. Riesz (1932)**, Sur un theoreme de maximum de MM Hardy et Littlewood — [fuente](https://doi.org/10.1112/jlms/s1-7.1.10).\n- **105. Royer (1977)**, Wigner function as the expectation value of a parity operator — [fuente](https://doi.org/10.1103/physreva.15.449).\n- **106. Rudin (1971)**, Lectures on the Edge-of-the-Wedge Theorem.\n- **107. Schatte (1988)**, On strong versions of the central limit theorem.\n- **109. Selberg (1946)**, Contributions to the theory of the Riemann zeta-function.\n- **110. Sen (1972)**, Finite population sampling and weak convergence to a Brownian bridge.\n- **111. Serre (1979)**, Local Fields — [fuente](https://doi.org/10.1007/978-1-4757-5673-9).\n- **113. Silverman (2009)**, The Arithmetic of Elliptic Curves.\n- **115. Spira (1994)**, Some zeros of the Titchmarsh counterexample.\n- **116. Stark (1967)**, A complete determination of the complex quadratic fields of class-number one — [fuente](https://doi.org/10.1307/mmj/1028999653).\n- **120. Titchmarsh (1948)**, Introduction to the Theory of Fourier Integrals.\n- **123. Tsang (1985)**, The distribution of r-tuples of squarefree numbers.\n- **124. Tsang (1984)**, The distribution of the values of the Riemann zeta function.\n- **126. Vishik (1976)**, Non-archimedean measures connected with Dirichlet series — [fuente](https://doi.org/10.1070/sm1976v028n02abeh001648).\n- **127. Vlastakis (2013)**, Deterministically encoding quantum information using 100-photon Schrodinger cat states — [fuente](https://doi.org/10.1126/science.1243289).\n- **128. Whittaker (1927)**, A Course of Modern Analysis.\n\nLa referencia 39 carece de título o páginas de capítulo.\n",
+ "previous_incorporation_2026_11_23": {
+  "date": "2026-11-23",
+  "source_zip": "POSTRHERA_bibliografia.zip",
+  "source_loose": [
+   "Gross-Zagier_1985_On_Singular_Moduli.pdf (idéntico al del zip)",
+   "Gross-Zagier_1986_Heegner_Points_Derivatives_L_Series.pdf (idéntico al del zip)"
+  ],
+  "repository": "vcasana1/LIBRARY-TOTAL-28oct2026",
+  "branch": "main",
+  "base_commit": "5f26776a8b435c2b3b05cb50140e514341d51e23",
+  "policy": "Copias nuevas; SHA-256 de cada PDF coincide con fuentes.tsv del zip. Renumeración alfabética completa (ver RENUMERACION_2026-11-23.md). Sin duplicados binarios con los 382 PDF previos (comprobado con git hash-object frente al árbol).",
+  "files": [
+   {
+    "name": "386_Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf",
+    "original": "Stepanov_1969_On_the_Number_of_Points_of_a_Hyperelliptic_Curve.pdf",
+    "pages": 12,
+    "sha256": "3530c4315c1113a05f7c76a4dcc43cb2669f3be7bca8cd6cff4814c700c46b32",
+    "source": "https://www.mathnet.ru/eng/im2197",
+    "record": "https://doi.org/10.1070/IM1969v003n05ABEH000834"
+   },
+   {
+    "name": "055_Bombieri_1974_Counting_Points_on_Curves_Over_Finite_Fields.pdf",
+    "original": "Bombieri_1974_Counting_Points_on_Curves_Over_Finite_Fields.pdf",
+    "pages": 9,
+    "sha256": "cea9cb6ce192d7e8260239b6eabed718fee1c5c7d5204796b5f71aa5782ad358",
+    "source": "https://www.numdam.org/item/SB_1972-1973__15__234_0.pdf",
+    "record": "https://www.numdam.org/item/SB_1972-1973__15__234_0/"
+   },
+   {
+    "name": "387_Stepanov_1972_Congruences_in_Two_Unknowns.pdf",
+    "original": "Stepanov_1972_Congruences_in_Two_Unknowns.pdf",
+    "pages": 28,
+    "sha256": "4f6ac1019b26ddad6d35eb162b9482739a413946147bcbd4d17ed3ab1c297bce",
+    "source": "https://www.mathnet.ru/eng/im2329",
+    "record": "https://doi.org/10.1070/IM1972v006n04ABEH001895"
+   },
+   {
+    "name": "054_Bombieri_1966_On_Exponential_Sums_in_Finite_Fields_Russian_1968.pdf",
+    "original": "Bombieri_1966_On_Exponential_Sums_in_Finite_Fields_Russian_1968.pdf",
+    "pages": 30,
+    "sha256": "cbeec5f1c2099c30e04004daacbc725ba80ca2b2f9adfe6908882f48178c02ff",
+    "source": "https://www.mathnet.ru/eng/mat462",
+    "record": "https://www.mathnet.ru/eng/mat462"
+   },
+   {
+    "name": "056_Bombieri_1978_On_Exponential_Sums_in_Finite_Fields_II.pdf",
+    "original": "Bombieri_1978_On_Exponential_Sums_in_Finite_Fields_II.pdf",
+    "pages": 11,
+    "sha256": "5dcd0b624c6821472bfd72c2b5af8b1f98ca7ffea89b57fa2d1f4f8e914d6691",
+    "source": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0047/PPN356556735_0047.pdf",
+    "record": "https://gdz.sub.uni-goettingen.de/id/PPN356556735_0047"
+   },
+   {
+    "name": "153_Gallagher_1971_A_Larger_Sieve.pdf",
+    "original": "Gallagher_1971_A_Larger_Sieve.pdf",
+    "pages": 3,
+    "sha256": "3e9adb3a74d10ab8988b6bdd35c612f3581b1e713988ba78d909b7a1dd040943",
+    "source": "https://bibliotekanauki.pl/articles/1393976.pdf",
+    "record": "https://doi.org/10.4064/aa-18-1-77-81"
+   },
+   {
+    "name": "211_Hurwitz_1899_Lemniscatische_Functionen.pdf",
+    "original": "Hurwitz_1899_Lemniscatische_Functionen.pdf",
+    "pages": 31,
+    "sha256": "f8633a9bb4cf1513825cc584329bf6e0a67491da104abb7f481437832ae57a87",
+    "source": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0051/PPN235181684_0051.pdf",
+    "record": "https://doi.org/10.1007/BF01453637"
+   },
+   {
+    "name": "242_Katz_1975_Congruences_Bernoulli_Hurwitz.pdf",
+    "original": "Katz_1975_Congruences_Bernoulli_Hurwitz.pdf",
+    "pages": 5,
+    "sha256": "82b7434be7fbc57265518823864fc6dc5268b164253694846a0fbe2caa6eeee9",
+    "source": "https://web.math.princeton.edu/~nmk/old/congKlvS.pdf",
+    "record": "https://doi.org/10.1007/BF02547966"
+   },
+   {
+    "name": "247_Katz_1981_Divisibilities_Congruences_Cartier_Duality.pdf",
+    "original": "Katz_1981_Divisibilities_Congruences_Cartier_Duality.pdf",
+    "pages": 12,
+    "sha256": "050996c725c9f097746161d734aa2a0fcacf91515d7fe719f9cf2af079a89cf5",
+    "source": "https://web.math.princeton.edu/~nmk/old/divcongCartier.pdf",
+    "record": "https://web.math.princeton.edu/~nmk/old/"
+   },
+   {
+    "name": "030_Bannai-Kobayashi_2016_Integral_Structures_pAdic_Fourier_Theory.pdf",
+    "original": "Bannai-Kobayashi_2016_Integral_Structures_pAdic_Fourier_Theory.pdf",
+    "pages": 31,
+    "sha256": "22b7aefc2c7a05f6b25c02bac2cd5f1ec73469ce3df6b8c5fbd259d1274ff68b",
+    "source": "https://www.numdam.org/item/AIF_2016__66_2_521_0.pdf",
+    "record": "https://doi.org/10.5802/aif.3018"
+   },
+   {
+    "name": "029_Bannai-Kobayashi_2010_Algebraic_Theta_Functions_arXiv_v4.pdf",
+    "original": "Bannai-Kobayashi_2010_Algebraic_Theta_Functions_arXiv_v4.pdf",
+    "pages": 55,
+    "sha256": "eea5e9a0d75d4a5b6ab7a801d5a9d861c0d2591bc360bed64cfa121bbe79267e",
+    "source": "https://arxiv.org/pdf/math/0610163",
+    "record": "https://arxiv.org/abs/math/0610163v4"
+   },
+   {
+    "name": "028_Bannai-Kobayashi-Tsuji_2010_Elliptic_Polylogarithm_CM.pdf",
+    "original": "Bannai-Kobayashi-Tsuji_2010_Elliptic_Polylogarithm_CM.pdf",
+    "pages": 51,
+    "sha256": "a554b0462e876df791705584b02942ff1e99e876913f990a9fae57e11c1848c0",
+    "source": "https://www.numdam.org/item/10.24033/asens.2119.pdf",
+    "record": "https://doi.org/10.24033/asens.2119"
+   },
+   {
+    "name": "027_Bannai-Furusho-Kobayashi_2014_Eisenstein_Kronecker_Series_arXiv_v2.pdf",
+    "original": "Bannai-Furusho-Kobayashi_2014_Eisenstein_Kronecker_Series_arXiv_v2.pdf",
+    "pages": 28,
+    "sha256": "0876144ea3afc649fa77074ea924fc1236eecc8609c2b386eaaa844860e4a007",
+    "source": "https://arxiv.org/pdf/0807.4007",
+    "record": "https://arxiv.org/abs/0807.4007v2"
+   },
+   {
+    "name": "120_Deuring_1941_Typen_Multiplikatorenringe.pdf",
+    "original": "Deuring_1941_Typen_Multiplikatorenringe.pdf",
+    "pages": 76,
+    "sha256": "f4845d096ce4ea1ea627f8384b8d798c508291f201f52c59dc10c5b9a8c81c7a",
+    "source": "https://download.uni-mainz.de/mathematik/Algebraische%20Geometrie/Lehre/WS23.Padische.1941.Deuring.pdf",
+    "record": "https://doi.org/10.1007/BF02940746"
+   },
+   {
+    "name": "361_Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf",
+    "original": "Robert_1978_Nombres_de_Hurwitz_et_Unites_Elliptiques.pdf",
+    "pages": 94,
+    "sha256": "a8fe70887fa5249f4af4fd2db79d8793865db49c31135f2a04a05e761a25ba89",
+    "source": "https://www.numdam.org/article/ASENS_1978_4_11_3_297_0.pdf",
+    "record": "https://www.numdam.org/item/ASENS_1978_4_11_3_297_0/"
+   },
+   {
+    "name": "360_Robert_1975_Regularite_Ideaux_Premiers_CM.pdf",
+    "original": "Robert_1975_Regularite_Ideaux_Premiers_CM.pdf",
+    "pages": 7,
+    "sha256": "79b9c05cdd15b5faaec4f2bba76bf296e982d17505ceb91a5b8d12b630b9c1ef",
+    "source": "https://www.numdam.org/item/AST_1975__24-25__75_0.pdf",
+    "record": "https://www.numdam.org/item/AST_1975__24-25__75_0/"
+   },
+   {
+    "name": "245_Katz_1977_Formal_Groups_and_pAdic_Interpolation.pdf",
+    "original": "Katz_1977_Formal_Groups_and_pAdic_Interpolation.pdf",
+    "pages": 12,
+    "sha256": "28da02232c0a3d6218625028563fa3735cd423ebd0e0333aa557079ef59ad6fd",
+    "source": "https://www.numdam.org/article/AST_1977__41-42__55_0.pdf",
+    "record": "https://www.numdam.org/item/AST_1977__41-42__55_0/"
+   },
+   {
+    "name": "244_Katz_1977_Eisenstein_Measure_and_pAdic_Interpolation.pdf",
+    "original": "Katz_1977_Eisenstein_Measure_and_pAdic_Interpolation.pdf",
+    "pages": 75,
+    "sha256": "99069b272167f80e1a34a0c90be68499e1fa0a6a6ace78f93e5f6500845ffd0d",
+    "source": "https://web.math.princeton.edu/~nmk/old/eismeasure.pdf",
+    "record": "https://web.math.princeton.edu/~nmk/old/"
+   },
+   {
+    "name": "243_Katz_1976_pAdic_Interpolation_Real_Analytic_Eisenstein_Series.pdf",
+    "original": "Katz_1976_pAdic_Interpolation_Real_Analytic_Eisenstein_Series.pdf",
+    "pages": 114,
+    "sha256": "591a3e6e73127542af9d31669fc2fc19cf6fd208c7de6a85758b812121a817f7",
+    "source": "https://web.math.princeton.edu/~nmk/old/padicinterp.pdf",
+    "record": "https://annals.math.princeton.edu/1976/104-3/p06"
+   },
+   {
+    "name": "246_Katz_1978_pAdic_L_Functions_for_CM_Fields.pdf",
+    "original": "Katz_1978_pAdic_L_Functions_for_CM_Fields.pdf",
+    "pages": 100,
+    "sha256": "3053406361983f8e53faaeed7d899b092453a0e14e19bee0afd9c2941f6cee4b",
+    "source": "https://web.math.princeton.edu/~nmk/old/padicLCM.pdf",
+    "record": "https://web.math.princeton.edu/~nmk/old/"
+   },
+   {
+    "name": "008_Andreatta-Iovita_2024_Katz_Type_pAdic_L_Nonsplit_arXiv_v3.pdf",
+    "original": "Andreatta-Iovita_2024_Katz_Type_pAdic_L_Nonsplit_arXiv_v3.pdf",
+    "pages": 57,
+    "sha256": "19d5cf03cc062f921b9b025e6f275ed4d75ca0e3c4bbf65a30a94d6d4ea97fb7",
+    "source": "https://arxiv.org/pdf/1905.00792",
+    "record": "https://arxiv.org/abs/1905.00792v3"
+   },
+   {
+    "name": "067_Boxall_1986_pAdic_Interpolation_Logarithmic_Derivatives.pdf",
+    "original": "Boxall_1986_pAdic_Interpolation_Logarithmic_Derivatives.pdf",
+    "pages": 28,
+    "sha256": "662d89cc8b0b5f9967483759d33a445fbd4277972666e6982a638926deacd39f",
+    "source": "https://www.numdam.org/item/AIF_1986__36_3_1_0.pdf",
+    "record": "https://www.numdam.org/item/AIF_1986__36_3_1_0/"
+   },
+   {
+    "name": "280_Lazard_1955_Groupes_de_Lie_Formels.pdf",
+    "original": "Lazard_1955_Groupes_de_Lie_Formels.pdf",
+    "pages": 25,
+    "sha256": "ad8c6f6cbeac9fed184ce4a11ad7034052d8321cf58eef41b4922c41bd9965e8",
+    "source": "https://www.numdam.org/item/10.24033/bsmf.1462.pdf",
+    "record": "https://doi.org/10.24033/bsmf.1462"
+   },
+   {
+    "name": "002_Adam_2020_Generalized_Hypergeometric_Expansion_Hurwitz_Zeta.pdf",
+    "original": "Adam_2020_Generalized_Hypergeometric_Expansion_Hurwitz_Zeta.pdf",
+    "pages": 32,
+    "sha256": "f7d60f3aa8cd4dfb15f35e122f62dea76570bee4c2468f49f14d278dbf662510",
+    "source": "https://arxiv.org/pdf/2009.07134",
+    "record": "https://arxiv.org/abs/2009.07134"
+   },
+   {
+    "name": "004_Alkan_2013_Harmonic_Zeta_Log_Sine_Integrals.pdf",
+    "original": "Alkan_2013_Harmonic_Zeta_Log_Sine_Integrals.pdf",
+    "pages": 36,
+    "sha256": "65c846f40e4dbec8df4cba407587b88ba21bb859fd4778a4d0795f6093ba596c",
+    "source": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805799893224603650-1805799893224603650-68bba1c69bbe72ba8dae7b9eeef33c68.pdf",
+    "record": "https://intlpress.com/api/bgcloud-front/resource/pdf/volume/1805799893224603650-1805799893224603650-68bba1c69bbe72ba8dae7b9eeef33c68.pdf"
+   },
+   {
+    "name": "040_Bensimhoun_2024_Asymptotic_Limit_Problems_arXiv_v2.pdf",
+    "original": "Bensimhoun_2024_Asymptotic_Limit_Problems_arXiv_v2.pdf",
+    "pages": 26,
+    "sha256": "422ce6125021e98c919725302f9120829c3aee762c23f08b64a0155aefb73e2c",
+    "source": "https://arxiv.org/pdf/2404.03513v2",
+    "record": "https://arxiv.org/abs/2404.03513v2"
+   },
+   {
+    "name": "063_Borwein-Straub_2012_Log_Sine_Evaluations_Mahler_Measures_Preprint.pdf",
+    "original": "Borwein-Straub_2012_Log_Sine_Evaluations_Mahler_Measures_Preprint.pdf",
+    "pages": 25,
+    "sha256": "473010bb0eb09e9fd2b1295206e111687c80bf8f1f132437468406840ce65f7c",
+    "source": "https://arminstraub.com/downloads/pub/logsin1.pdf",
+    "record": "https://doi.org/10.1017/S1446788712000067"
+   },
+   {
+    "name": "089_Choi-Cho-Srivastava_2009_Log_Sine_Integrals.pdf",
+    "original": "Choi-Cho-Srivastava_2009_Log_Sine_Integrals.pdf",
+    "pages": 19,
+    "sha256": "717f3631b61c33c93cf854c92db1826db9c617db74a4d9a8b02f5dba0749fa03",
+    "source": "https://journals.msp.org/mscand/article/download/582/581",
+    "record": "https://doi.org/10.7146/math.scand.a-15115"
+   },
+   {
+    "name": "146_Fuchs_2025_Fejer_Kernel_Prime_Indicators.pdf",
+    "original": "Fuchs_2025_Fejer_Kernel_Prime_Indicators.pdf",
+    "pages": 34,
+    "sha256": "23090c053006489626be57a3cc238e590403ef2458c8935386f0698e84f5d240",
+    "source": "https://arxiv.org/pdf/2506.18933",
+    "record": "https://arxiv.org/abs/2506.18933"
+   },
+   {
+    "name": "203_Hilberdink_2011_Flows_of_Mellin_Transforms.pdf",
+    "original": "Hilberdink_2011_Flows_of_Mellin_Transforms.pdf",
+    "pages": 16,
+    "sha256": "fdf84a6b4b8e77c0423bbacca96a9ce06a91af15b505d977f0f8790a34d17646",
+    "source": "https://www.numdam.org/item/JTNB_2011__23_2_455_0.pdf",
+    "record": "https://doi.org/10.5802/jtnb.771"
+   },
+   {
+    "name": "249_Kellerhals_1995_Volumes_in_Hyperbolic_5_Space_Author.pdf",
+    "original": "Kellerhals_1995_Volumes_in_Hyperbolic_5_Space_Author.pdf",
+    "pages": 28,
+    "sha256": "91678a47daa02314032ef19eb3b7961c3f3497f788e1dc06403098c0e7bee89a",
+    "source": "https://homeweb.unifr.ch/kellerha/pub/gafa.pdf",
+    "record": "https://doi.org/10.1007/BF01902056"
+   },
+   {
+    "name": "254_Koblitz_1983_pAdic_Eigen_Functions_Kubert_Distributions.pdf",
+    "original": "Koblitz_1983_pAdic_Eigen_Functions_Kubert_Distributions.pdf",
+    "pages": 13,
+    "sha256": "a054551fb889e507c25093689e73b71cf65b1951b35469d4c24f01c1c7ccaf94",
+    "source": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3D30C0F9DB6C76245C7D92DFBA091D05/S0008414X00027024a.pdf/padic_eigeneunctions_for_kubert_distributions.pdf",
+    "record": "https://doi.org/10.4153/CJM-1983-038-8"
+   },
+   {
+    "name": "274_Lagarias-Li_2016_Lerch_Zeta_IV_Hecke_Operators_arXiv_v3.pdf",
+    "original": "Lagarias-Li_2016_Lerch_Zeta_IV_Hecke_Operators_arXiv_v3.pdf",
+    "pages": 42,
+    "sha256": "38c85ba6db693d302df4d5ac7da6a6dc4793b122031859a67a078806a63a4fe1",
+    "source": "https://arxiv.org/pdf/1511.08116",
+    "record": "https://arxiv.org/abs/1511.08116v3"
+   },
+   {
+    "name": "350_Porubsky_2000_Covering_Systems_Kubert_Identities.pdf",
+    "original": "Porubsky_2000_Covering_Systems_Kubert_Identities.pdf",
+    "pages": 34,
+    "sha256": "1b628b5bd303041a63a673de6dace1a3668e393f8357981afec248b3aebb8488",
+    "source": "https://dml.cz/bitstream/handle/10338.dmlcz/136785/MathSlov_50-2000-4_3.pdf",
+    "record": "https://www.dml.cz/handle/10338.dmlcz/136785"
+   },
+   {
+    "name": "376_Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf",
+    "original": "Shalev_2025_Log_Sine_Integrals_Apery_Like_Sums.pdf",
+    "pages": 19,
+    "sha256": "a81c8101aa9067a5a2ccb595076b13bd54617191bf0c26d4ba860c4b3048aaf8",
+    "source": "https://arxiv.org/pdf/2508.05770",
+    "record": "https://arxiv.org/abs/2508.05770"
+   },
+   {
+    "name": "404_Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf",
+    "original": "Umezawa_2019_Multiple_Zeta_Values_Iterated_Log_Sine_arXiv_v1.pdf",
+    "pages": 18,
+    "sha256": "8da2df9cb0fc15033abb7c2df0bc56a23e1e529683b5fc7163436c32693bfa34",
+    "source": "https://arxiv.org/pdf/1904.09717",
+    "record": "https://arxiv.org/abs/1904.09717v1"
+   },
+   {
+    "name": "414_Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf",
+    "original": "Zagier_2006_The_Mellin_Transform_and_Related_Analytic_Techniques.pdf",
+    "pages": 16,
+    "sha256": "c6b15cb06bd22d740febd77c1627701b55658edf4e9dfdc74fe7980b8696d622",
+    "source": "https://people.mpim-bonn.mpg.de/zagier/files/tex/MellinTransform/fulltext.pdf",
+    "record": "https://people.mpim-bonn.mpg.de/zagier/files/tex/MellinTransform/fulltext.pdf"
+   },
+   {
+    "name": "415_Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf",
+    "original": "Zhang-Williams_1995_Values_Riemann_Zeta_Integrals.pdf",
+    "pages": 23,
+    "sha256": "afb68a25f50b175fa0655bc9c2f79bcdcf6b38b2c01f86ecceeac8257d0bc4a7",
+    "source": "https://msp.org/pjm/1995/168-2/pjm-v168-n2-p04-p.pdf",
+    "record": "https://doi.org/10.2140/pjm.1995.168.271"
+   },
+   {
+    "name": "173_Gross-Zagier_1985_On_Singular_Moduli.pdf",
+    "original": "Gross-Zagier_1985_On_Singular_Moduli.pdf",
+    "pages": 31,
+    "sha256": "24c0742860b4a27c14e0db7c7e67391acebc9df54d337c72eec5f363ed92cfbf",
+    "source": "https://doi.org/10.1515/crll.1985.355.191",
+    "record": "https://doi.org/10.1515/crll.1985.355.191"
+   },
+   {
+    "name": "174_Gross-Zagier_1986_Heegner_Points_Derivatives_L_Series.pdf",
+    "original": "Gross-Zagier_1986_Heegner_Points_Derivatives_L_Series.pdf",
+    "pages": 96,
+    "sha256": "8afee839cdc0e2056c6dcbe348e39c0a6aa27344125d8c3b80dd735f2e6d9521",
+    "source": "https://doi.org/10.1007/BF01388809",
+    "record": "https://doi.org/10.1007/BF01388809"
+   }
+  ],
+  "not_incorporated": {
+   "REFERENCIAS_POSTRHERA.md / fuentes.tsv": "metadatos del zip"
+  }
+ }
+}
