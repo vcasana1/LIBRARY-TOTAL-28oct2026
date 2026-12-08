@@ -1,37 +1,10 @@
 TP v13 — REFERENCIAS PENDIENTES DE PDF
-62 referencias, numeración de la lista original.
+53 referencias, numeración de la lista original.
 Los DOI indicados proceden de la lista original o de la búsqueda bibliográfica; no garantizan acceso al texto completo.
 Los casos sin DOI no implican que no exista.
 
-3. Alboiu (2015). On the parity of the prime-counting function and related problems.
-   DOI: https://doi.org/10.1007/s11139-014-9596-1
-
-4. Alladi (1982). Asymptotic estimates of sums involving the Moebius function II.
-   DOI: https://doi.org/10.1090/S0002-9947-1982-0656482-7
-
-11. Behrend (1946). On sets of integers which contain no three terms in arithmetical progression.
-   DOI: https://doi.org/10.1073/pnas.32.12.331
-
-16. Bombieri (1999). Complements to Li's criterion for the Riemann hypothesis.
-   DOI: https://doi.org/10.1006/jnth.1999.2392
-
-19. Bremermann (1958). Proof of dispersion relations in quantized field theories.
-   DOI: https://doi.org/10.1103/PhysRev.109.2178
-
-20. Brosamler (1988). An almost everywhere central limit theorem.
-   DOI: https://doi.org/10.1017/S0305004100065750
-
-22. Cassels (1997). An Introduction to the Geometry of Numbers.
-   DOI: https://doi.org/10.1007/978-3-642-62035-5
-
-26. Clopper (1934). The use of confidence or fiducial limits illustrated in the case of the binomial.
-   DOI: https://doi.org/10.1093/biomet/26.4.404
-
 27. Cochran (1977). Sampling Techniques.
    DOI: https://doi.org/10.2307/2528108
-
-28. Csaki (1981). Excursion and meander in random walk.
-   DOI: https://doi.org/10.2307/3315296
 
 29. Csordas (1994). Lehmer pairs of zeros the de Bruijn Newman constant and the Riemann hypothesis.
    DOI: https://doi.org/10.1007/BF01205170

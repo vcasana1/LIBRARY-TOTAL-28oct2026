@@ -1,8 +1,10 @@
 # Referencias TP v13
 
-Se añadieron 52 referencias en PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
+Se añadieron 61 referencias en PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
 
 Los nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente. La referencia 77 de Lucas está dividida en tres PDF (pp. 184–196, 197–240 y 289–321).
+
+Cassels: reimpresión de la edición de 1971, en tres PDF consecutivos. La reseña de Cochran no sustituye al libro, que sigue pendiente.
 
 ## Recursos en línea
 
@@ -13,18 +15,9 @@ Lista en texto plano con DOI: [PENDIENTES_DOI.txt](PENDIENTES_DOI.txt).
 
 ## Pendientes de conseguir o verificar
 
-Las siguientes 62 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
+Las siguientes 53 referencias aún no tienen PDF verificado aquí. Se han consultado índices y, cuando se identificó, se enlaza la página del artículo. La ausencia de PDF no demuestra que sea inaccesible.
 
-- **3. Alboiu (2015)**, On the parity of the prime-counting function and related problems.
-- **4. Alladi (1982)**, Asymptotic estimates of sums involving the Moebius function II.
-- **11. Behrend (1946)**, On sets of integers which contain no three terms in arithmetical progression.
-- **16. Bombieri (1999)**, Complements to Li's criterion for the Riemann hypothesis.
-- **19. Bremermann (1958)**, Proof of dispersion relations in quantized field theories.
-- **20. Brosamler (1988)**, An almost everywhere central limit theorem — [fuente](https://doi.org/10.1017/s0305004100065750).
-- **22. Cassels (1997)**, An Introduction to the Geometry of Numbers — [fuente](https://doi.org/10.1007/978-3-642-62035-5).
-- **26. Clopper (1934)**, The use of confidence or fiducial limits illustrated in the case of the binomial.
 - **27. Cochran (1977)**, Sampling Techniques.
-- **28. Csaki (1981)**, Excursion and meander in random walk.
 - **29. Csordas (1994)**, Lehmer pairs of zeros the de Bruijn Newman constant and the Riemann hypothesis.
 - **30. Davenport (2000)**, Multiplicative Number Theory — [fuente](https://doi.org/10.1007/978-1-4757-5927-3).
 - **31. Davenport (1937)**, On some infinite series involving arithmetical functions II.

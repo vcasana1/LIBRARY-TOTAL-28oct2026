@@ -1,5 +1,83 @@
 # LIBRARY TOTAL — índice vigente
 
+**Actualizado: 8 de diciembre de 2026.** La biblioteca contiene 422 PDF en la raíz y 67 PDF en la carpeta TP-v13, además del documento parcial en DOCUMENTOS_PARCIALES. La relación histórica inferior describe la situación del 23 de noviembre y sus pendientes pueden haber cambiado.
+
+## Carpeta TP-v13: catálogo actualizado
+
+Se han incorporado 11 documentos distintos del lote recibido, sin duplicados. Cassels está repartido en tres archivos consecutivos (páginas del PDF 1–119, 120–238 y 239–356). La reseña de Cochran de 1965 es una reseña y no el libro; Blok y Gremmen es un artículo independiente.
+
+- [002_Akbary_2014.pdf](TP-v13/002_Akbary_2014.pdf)
+- [003_Alboiu_2014_Parity_Prime_Counting_Function.pdf](TP-v13/003_Alboiu_2014_Parity_Prime_Counting_Function.pdf)
+- [004_Alladi_1982_Moebius_Function_II.pdf](TP-v13/004_Alladi_1982_Moebius_Function_II.pdf)
+- [005_Amice_1975.pdf](TP-v13/005_Amice_1975.pdf)
+- [007_Ardila_2003.pdf](TP-v13/007_Ardila_2003.pdf)
+- [008_Baez-Duarte_2005.pdf](TP-v13/008_Baez-Duarte_2005.pdf)
+- [011_Behrend_1946_Three_Term_Arithmetic_Progressions.pdf](TP-v13/011_Behrend_1946_Three_Term_Arithmetic_Progressions.pdf)
+- [012_Blais_2021.pdf](TP-v13/012_Blais_2021.pdf)
+- [013_Blais_2004.pdf](TP-v13/013_Blais_2004.pdf)
+- [014_Boissonneault_2009.pdf](TP-v13/014_Boissonneault_2009.pdf)
+- [016_Bombieri-Lagarias_1999_Complements_Li_Criterion.pdf](TP-v13/016_Bombieri-Lagarias_1999_Complements_Li_Criterion.pdf)
+- [017_Bonin_2003.pdf](TP-v13/017_Bonin_2003.pdf)
+- [019_Bremermann-Oehme-Taylor_1958_Dispersion_Relations.pdf](TP-v13/019_Bremermann-Oehme-Taylor_1958_Dispersion_Relations.pdf)
+- [020_Brosamler_1988_Almost_Everywhere_Central_Limit_Theorem.pdf](TP-v13/020_Brosamler_1988_Almost_Everywhere_Central_Limit_Theorem.pdf)
+- [021_Carneiro_2013.pdf](TP-v13/021_Carneiro_2013.pdf)
+- [022_Cassels_Geometry_of_Numbers_1997_Parte_1_de_3.pdf](TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_1_de_3.pdf)
+- [022_Cassels_Geometry_of_Numbers_1997_Parte_2_de_3.pdf](TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_2_de_3.pdf)
+- [022_Cassels_Geometry_of_Numbers_1997_Parte_3_de_3.pdf](TP-v13/022_Cassels_Geometry_of_Numbers_1997_Parte_3_de_3.pdf)
+- [023_Cellarosi_2013.pdf](TP-v13/023_Cellarosi_2013.pdf)
+- [024_Chan_2023.pdf](TP-v13/024_Chan_2023.pdf)
+- [025_Clerk_2007.pdf](TP-v13/025_Clerk_2007.pdf)
+- [026_Clopper-Pearson_1934_Binomial_Confidence_Limits.pdf](TP-v13/026_Clopper-Pearson_1934_Binomial_Confidence_Limits.pdf)
+- [028_Csaki-Mohanty_1981_Excursion_and_Meander.pdf](TP-v13/028_Csaki-Mohanty_1981_Excursion_and_Meander.pdf)
+- [032_Dobner_2024.pdf](TP-v13/032_Dobner_2024.pdf)
+- [034_Espinosa_2000.pdf](TP-v13/034_Espinosa_2000.pdf)
+- [040_Frobenius_1877.pdf](TP-v13/040_Frobenius_1877.pdf)
+- [044_Gorodetsky_2023.pdf](TP-v13/044_Gorodetsky_2023.pdf)
+- [045_Gorodetsky_2021.pdf](TP-v13/045_Gorodetsky_2021.pdf)
+- [048_Hackmann_2016.pdf](TP-v13/048_Hackmann_2016.pdf)
+- [053_Heyl_2013.pdf](TP-v13/053_Heyl_2013.pdf)
+- [062_Johnson_2010.pdf](TP-v13/062_Johnson_2010.pdf)
+- [063_Kanemitsu_1996.pdf](TP-v13/063_Kanemitsu_1996.pdf)
+- [064_Kirchmair_2013.pdf](TP-v13/064_Kirchmair_2013.pdf)
+- [066_Koch_2007.pdf](TP-v13/066_Koch_2007.pdf)
+- [067_Koukoulopoulos_2020.pdf](TP-v13/067_Koukoulopoulos_2020.pdf)
+- [068_Kubert_1979.pdf](TP-v13/068_Kubert_1979.pdf)
+- [070_Lagarias_2020.pdf](TP-v13/070_Lagarias_2020.pdf)
+- [071_Lamzouri_2026.pdf](TP-v13/071_Lamzouri_2026.pdf)
+- [074_Lee_2019.pdf](TP-v13/074_Lee_2019.pdf)
+- [077_Lucas_1878.pdf](TP-v13/077_Lucas_1878.pdf)
+- [077_Lucas_1878_2369311.pdf](TP-v13/077_Lucas_1878_2369311.pdf)
+- [077_Lucas_1878_2369373.pdf](TP-v13/077_Lucas_1878_2369373.pdf)
+- [078_Martin_2023.pdf](TP-v13/078_Martin_2023.pdf)
+- [079_Matiyasevich_2014.pdf](TP-v13/079_Matiyasevich_2014.pdf)
+- [080_Matomaki_2015.pdf](TP-v13/080_Matomaki_2015.pdf)
+- [081_Matomaki_2020.pdf](TP-v13/081_Matomaki_2020.pdf)
+- [082_Matomaki_2026.pdf](TP-v13/082_Matomaki_2026.pdf)
+- [084_Menchoff_1923.pdf](TP-v13/084_Menchoff_1923.pdf)
+- [085_Mertens_1874.pdf](TP-v13/085_Mertens_1874.pdf)
+- [093_OpenAI_2026.pdf](TP-v13/093_OpenAI_2026.pdf)
+- [095_Pandey_2024.pdf](TP-v13/095_Pandey_2024.pdf)
+- [096_Pandey_2026.pdf](TP-v13/096_Pandey_2026.pdf)
+- [099_Pollack_2023.pdf](TP-v13/099_Pollack_2023.pdf)
+- [100_Rademacher_1922.pdf](TP-v13/100_Rademacher_1922.pdf)
+- [103_Rigetti_2012.pdf](TP-v13/103_Rigetti_2012.pdf)
+- [108_Sears_2012.pdf](TP-v13/108_Sears_2012.pdf)
+- [112_Siegel_1935.pdf](TP-v13/112_Siegel_1935.pdf)
+- [114_Sondow_2010.pdf](TP-v13/114_Sondow_2010.pdf)
+- [117_Stickelberger_1890.pdf](TP-v13/117_Stickelberger_1890.pdf)
+- [118_Tao_2017.pdf](TP-v13/118_Tao_2017.pdf)
+- [119_Teravainen_2025.pdf](TP-v13/119_Teravainen_2025.pdf)
+- [121_Tolev_2006.pdf](TP-v13/121_Tolev_2006.pdf)
+- [122_Tsang_1986.pdf](TP-v13/122_Tsang_1986.pdf)
+- [125_Verjovsky_2026.pdf](TP-v13/125_Verjovsky_2026.pdf)
+- [129_Yan_2018.pdf](TP-v13/129_Yan_2018.pdf)
+- [Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf](TP-v13/Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf)
+- [Resena_Cochran_Sampling_Techniques_1965.pdf](TP-v13/Resena_Cochran_Sampling_Techniques_1965.pdf)
+
+---
+
+# Inventario histórico de la raíz (23 de noviembre de 2026)
+
 **Repositorio:** `vcasana1/LIBRARY-TOTAL-28oct2026` · **Rama:** `main` · **Comprobación:** 2026-11-23 · **PDF principales:** 422 (`001`–`422`, en orden alfabético ASCII, sin huecos numéricos ni duplicados binarios), más 1 PDF parcial identificado en `DOCUMENTOS_PARCIALES/`. Las versiones distintas de una misma obra se conservan expresamente.
 
 **Ruta del Mac comprobada:** `/Users/vcasana/Documents/LIBRARY TOTAL/`. Los 337 PDF previos coincidían con `main` en el commit `e6473ce42726d1e6103059a977ea0c3d2022ef79`. Incorporación del 2026-11-01: 16 PDF nuevos numerados 338–353 y 1 parcial separado, copiados desde Descargas; los originales de Descargas y los PDF 001–337 se conservan sin cambios. El registro `INCORPORACIONES_2026-11-01.json` se retiró el 2026-11-22 (queda en el historial de git, commit `4a661ae`). **Incorporación y renumeración del 2026-11-22:** 26 PDF nuevos (bibliografía de Alpöge, §21) y renumeración completa de la carpeta en orden alfabético; los números 001–353 y 338–353 citados en notas anteriores y en el registro del 2026-11-01 corresponden a la numeración antigua; equivalencias en `RENUMERACION_2026-11-22.md` (retirado el 2026-11-23; tabla acumulada en `RENUMERACION_2026-11-23.md`). **Segunda incorporación del 2026-11-22:** 3 PDF (Gallagher 1970; Motohashi 1977 y 1978), copiados desde Descargas, y nueva renumeración completa a 382 PDF; `RENUMERACION_2026-11-22.md` (retirado el 2026-11-23; tabla acumulada en `RENUMERACION_2026-11-23.md`) se ha rehecho y da cada número en la numeración del 2026-11-01, en la primera del 2026-11-22 (379 PDF) y el vigente; la tabla anterior se ha retirado. **Incorporación y renumeración del 2026-11-23:** 40 PDF nuevos (bibliografía de postRHera: método de Stepanov–Bombieri, curvas CM y números de Hurwitz, interpolación $p$-ádica, módulos singulares de Gross–Zagier, integrales log-seno), copiados desde `POSTRHERA_bibliografia.zip` y dos PDF sueltos idénticos a los del zip; renumeración completa a 422 PDF (`RENUMERACION_2026-11-23.md`, hashes en `INCORPORACIONES_2026-11-23.json`). Los índices del 2026-11-22 (`RENUMERACION_2026-11-22.md` e `INCORPORACIONES_2026-11-22.json`) se retiraron el 2026-11-23 y quedan en el historial de git (commit `5f26776`).
