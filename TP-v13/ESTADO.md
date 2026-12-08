@@ -1,6 +1,6 @@
 # Referencias TP v13
 
-Se añadieron 61 referencias en PDF en esta carpeta. Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
+La carpeta contiene 68 PDF (61 referencias de la lista original, más los añadidos posteriores indicados abajo). Además, 13 referencias ya estaban en la raíz: 1, 6, 9, 10, 15, 18, 38, 50, 60, 61, 73, 75 y 104.
 
 Los nombres de archivo comienzan con el número de la lista original. Algunas son prepublicaciones; la versión consta en la fuente. La referencia 77 de Lucas está dividida en tres PDF (pp. 184–196, 197–240 y 289–321).
 

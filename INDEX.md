@@ -1,6 +1,6 @@
 # LIBRARY TOTAL — índice vigente
 
-**Actualizado: 8 de diciembre de 2026.** La biblioteca contiene 422 PDF en la raíz y 67 PDF en la carpeta TP-v13, además del documento parcial en DOCUMENTOS_PARCIALES. La relación histórica inferior describe la situación del 23 de noviembre y sus pendientes pueden haber cambiado.
+**Actualizado: 8 de diciembre de 2026.** La biblioteca contiene 422 PDF en la raíz (numeración vigente del 23 de noviembre de 2026) y 68 PDF en la carpeta TP-v13, además del documento parcial en DOCUMENTOS_PARCIALES.
 
 ## Carpeta TP-v13: catálogo actualizado
 
@@ -72,15 +72,16 @@ Se han incorporado 11 documentos distintos del lote recibido, sin duplicados. Ca
 - [125_Verjovsky_2026.pdf](TP-v13/125_Verjovsky_2026.pdf)
 - [129_Yan_2018.pdf](TP-v13/129_Yan_2018.pdf)
 - [Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf](TP-v13/Blok-Gremmen_2016_Ecological_Innovation_Biomimicry.pdf)
+- [Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf](TP-v13/Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf) — K. Matomäki, X. Shao, T. Tao, J. Teräväinen, *Higher uniformity of arithmetic functions in short intervals I. All intervals*, Forum Math. Pi 11 (2023), e29, doi:10.1017/fmp.2023.28 (acceso abierto; añadido el 2026-12-08).
 - [Resena_Cochran_Sampling_Techniques_1965.pdf](TP-v13/Resena_Cochran_Sampling_Techniques_1965.pdf)
 
 ---
 
-# Inventario histórico de la raíz (23 de noviembre de 2026)
+# Raíz de la biblioteca (numeración vigente del 23 de noviembre de 2026)
 
 **Repositorio:** `vcasana1/LIBRARY-TOTAL-28oct2026` · **Rama:** `main` · **Comprobación:** 2026-11-23 · **PDF principales:** 422 (`001`–`422`, en orden alfabético ASCII, sin huecos numéricos ni duplicados binarios), más 1 PDF parcial identificado en `DOCUMENTOS_PARCIALES/`. Las versiones distintas de una misma obra se conservan expresamente.
 
-**Ruta del Mac comprobada:** `/Users/vcasana/Documents/LIBRARY TOTAL/`. Los 337 PDF previos coincidían con `main` en el commit `e6473ce42726d1e6103059a977ea0c3d2022ef79`. Incorporación del 2026-11-01: 16 PDF nuevos numerados 338–353 y 1 parcial separado, copiados desde Descargas; los originales de Descargas y los PDF 001–337 se conservan sin cambios. El registro `INCORPORACIONES_2026-11-01.json` se retiró el 2026-11-22 (queda en el historial de git, commit `4a661ae`). **Incorporación y renumeración del 2026-11-22:** 26 PDF nuevos (bibliografía de Alpöge, §21) y renumeración completa de la carpeta en orden alfabético; los números 001–353 y 338–353 citados en notas anteriores y en el registro del 2026-11-01 corresponden a la numeración antigua; equivalencias en `RENUMERACION_2026-11-22.md` (retirado el 2026-11-23; tabla acumulada en `RENUMERACION_2026-11-23.md`). **Segunda incorporación del 2026-11-22:** 3 PDF (Gallagher 1970; Motohashi 1977 y 1978), copiados desde Descargas, y nueva renumeración completa a 382 PDF; `RENUMERACION_2026-11-22.md` (retirado el 2026-11-23; tabla acumulada en `RENUMERACION_2026-11-23.md`) se ha rehecho y da cada número en la numeración del 2026-11-01, en la primera del 2026-11-22 (379 PDF) y el vigente; la tabla anterior se ha retirado. **Incorporación y renumeración del 2026-11-23:** 40 PDF nuevos (bibliografía de postRHera: método de Stepanov–Bombieri, curvas CM y números de Hurwitz, interpolación $p$-ádica, módulos singulares de Gross–Zagier, integrales log-seno), copiados desde `POSTRHERA_bibliografia.zip` y dos PDF sueltos idénticos a los del zip; renumeración completa a 422 PDF (`RENUMERACION_2026-11-23.md`, hashes en `INCORPORACIONES_2026-11-23.json`). Los índices del 2026-11-22 (`RENUMERACION_2026-11-22.md` e `INCORPORACIONES_2026-11-22.json`) se retiraron el 2026-11-23 y quedan en el historial de git (commit `5f26776`).
+**Ruta del Mac:** `/Users/vcasana/Documents/LIBRARY TOTAL/`. Numeración vigente: la del 2026-11-23 (422 PDF, `001`–`422`). Equivalencias con las numeraciones anteriores en `RENUMERACION_2026-11-23.md`; nombres originales, hashes y fuentes en `INCORPORACIONES_2026-11-23.json`. Las tablas e índices anteriores se han eliminado.
 
 ## Uso
 
@@ -690,7 +691,7 @@ Origen: `POSTRHERA_bibliografia.zip` (40 PDF) y dos PDF sueltos de Gross–Zagie
 
 ## Incorporación del 22 de noviembre de 2026 (segunda)
 
-Origen: `~/Downloads` (copias; los originales se conservan allí). Se renumeró la carpeta entera en orden alfabético ASCII (244 PDF cambian de número; ninguno cambia de contenido). Hashes en `INCORPORACIONES_2026-11-22.json` (retirado el 2026-11-23, commit `5f26776`) (`second_incorporation`).
+Origen: `~/Downloads` (copias; los originales se conservan allí). Se renumeró la carpeta entera en orden alfabético ASCII (244 PDF cambian de número; ninguno cambia de contenido). Equivalencias y hashes en `RENUMERACION_2026-11-23.md` e `INCORPORACIONES_2026-11-23.json`.
 
 | Número | Documento | Páginas PDF | Tipo |
 |---|---|---:|---|
@@ -702,7 +703,7 @@ Origen: `~/Downloads` (copias; los originales se conservan allí). Se renumeró 
 
 Origen: `~/Downloads/Bibliografia_Alpoge_20261122_sin_Howe_Davenport.zip` (524 MB), dividido en: (a) 25 PDF de contenido (2 libros: Hida y Bellaïche–Chenevier; 23 artículos, incluido el sustituto de Howe de Gan–Takeda) y 1 suplemento (anuncio de Alpöge), que entran en la biblioteca; (b) fuera de la carpeta plana, en Descargas: tu lista de 29 referencias (`00_Bibliografia_original_29_referencias.*`), el ZIP del código Lean (397 MB, supera el límite de 100 MB de GitHub), la página de verificación de Sutherland, `MANIFIESTO.csv`, `LEEME.txt` y `SHA256SUMS.txt`. Los SHA-256 de los 26 PDF coinciden con `SHA256SUMS.txt` del zip.
 
-Se renombraron según `Autor_Año_Título` y se **renumeró la carpeta entera** en orden alfabético ASCII del nombre sin número (los 16 PDF añadidos el 2026-11-01 estaban al final, fuera de orden). Equivalencias antiguo → nuevo en `RENUMERACION_2026-11-22.md` (retirado el 2026-11-23; tabla acumulada en `RENUMERACION_2026-11-23.md`); nombres originales, hashes y fuentes en `INCORPORACIONES_2026-11-22.json` (retirado el 2026-11-23, commit `5f26776`).
+Se renombraron según `Autor_Año_Título` y se **renumeró la carpeta entera** en orden alfabético ASCII del nombre sin número (los 16 PDF añadidos el 2026-11-01 estaban al final, fuera de orden). Equivalencias en `RENUMERACION_2026-11-23.md`; nombres originales, hashes y fuentes en `INCORPORACIONES_2026-11-23.json`.
 
 | Número | Documento | Páginas PDF | Tipo |
 |---|---|---:|---|
@@ -767,7 +768,6 @@ Se renombraron según `Autor_Año_Título` y se **renumeró la carpeta entera** 
 
 - `DOCUMENTOS_PARCIALES/Olver_1997_Asymptotics_Special_Functions_SOLO_Portada_Indice_8pp.pdf` — 8 páginas; solo portada e índice.
 
-Los nombres originales, hashes, duplicados y decisiones del 2026-11-01 estaban en `INCORPORACIONES_2026-11-01.json`, retirado el 2026-11-22; se recuperan del commit `4a661ae` del repositorio.
 
 ## Catálogo canónico de archivos (422 PDF principales)
 
