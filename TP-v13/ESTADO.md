@@ -6,6 +6,10 @@ Los nombres de archivo comienzan con el número de la lista original. Algunas so
 
 Cassels: reimpresión de la edición de 1971, en tres PDF consecutivos. La reseña de Cochran no sustituye al libro, que sigue pendiente.
 
+## Añadido el 2026-12-08
+
+- Matomäki, Shao, Tao, Teräväinen, *Higher uniformity of arithmetic functions in short intervals I. All intervals*, Forum Math. Pi 11 (2023), e29, doi:10.1017/fmp.2023.28 (acceso abierto): `Matomaki-Shao-Tao-Teravainen_2023_Higher_uniformity_I_All_intervals.pdf`.
+
 ## Recursos en línea
 
 - 90. [NIST DLMF § 5.11(ii)](https://dlmf.nist.gov/5.11#ii).
